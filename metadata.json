@@ -1,0 +1,6 @@
+{
+  "name": "FleetGuard by Engr. Bilal Mehmood",
+  "description": "Real-time vehicle speed threshold simulator with speaker alarm synthesis, voice-over problem announcements, and violation log tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
